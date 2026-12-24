@@ -3,153 +3,245 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Rishi Raj: field operations, technical education and software projects. Sunder Nagar, Himachal Pradesh.">
+<meta name="description" content="Rishi Raj: mechanical engineer, field operations lead and builder of AI agent systems. Sunder Nagar, Himachal Pradesh.">
 <title>Rishi Raj profile</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&family=Kalam:wght@400;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1f3f);--ink:light-dark(#10233f,#eaf1fb);--mute:light-dark(#4c5d76,#a9bcd8);--line:light-dark(#c5d2e4,#2f4a78);--blue:light-dark(#1f56a8,#17427f);--tint:light-dark(#e6eefa,#132c56);--link:light-dark(#1f56a8,#9cc4ff);--red:light-dark(#d4213f,#ff6b82)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--blue:#0f3a80;--deep:#0a2857;--ink:#12233f;--mute:#4a5b75;--paper:#fbfcfe;--line:#c3d1e6;--red:#d3203e;--pink:#ff6a82;--cond:"Barlow Condensed","Arial Narrow",Arial,sans-serif;--hand:Kalam,"Segoe Print","Comic Sans MS",cursive}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,"Segoe UI",Arial,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.in{max-width:1160px;margin:auto}
-h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
-h2{font-size:clamp(32px,4.4vw,46px);font-weight:700;margin-bottom:14px}
-h3{font-size:25px;font-weight:600}
-p{margin:0 0 14px;max-width:68ch}
-a{color:var(--link);text-underline-offset:3px}
-a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-.hero{background:var(--blue);color:#fff;position:relative;padding-bottom:0}
-.hero a{color:#fff}
-nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-bottom:clamp(32px,5vw,64px)}
-nav a{padding:10px 0;font-weight:500;text-decoration:none}nav a:hover{text-decoration:underline}
-h1{font-size:clamp(68px,13vw,150px);font-weight:700;line-height:.88;letter-spacing:-.01em}
-.lead{font-size:clamp(19px,2.1vw,24px);line-height:1.4;margin-top:22px;max-width:42ch}
-.ridge{display:block;width:100vw;margin-left:calc(50% - 50vw);height:clamp(250px,40vw,560px);margin-top:clamp(-50px,-3vw,-10px);overflow:hidden}
-.hero .in{position:relative;z-index:1}
-.dim{stroke-dasharray:1;animation:dr 1.4s ease-out}@keyframes dr{from{stroke-dashoffset:1}}
-.deep{background:light-dark(#12386f,#081630);color:#fff}
-.flow+.flow{margin-top:clamp(40px,6vw,72px)}.flow p{color:#cfe0f8;margin-top:8px}
-.flow h3{font-size:clamp(28px,3.4vw,38px)}
-.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:20px}
-.steps li{position:relative;padding:34px 18px 0 0}
-.steps li::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:#7fabeb}
-.steps li:last-child::before{right:auto;width:18px}
-.steps li::after{content:"";position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:50%;background:#fff}
-.steps li.me::after{background:#ff4f6d}
-.steps b{display:block;font-weight:600;font-size:19px;line-height:1.25}.steps span{display:block;color:#cfe0f8;font-size:15.5px;line-height:1.4;margin-top:4px}
-.keyp{display:flex;align-items:center;gap:10px}.keyp i{flex:none;width:18px;height:18px;border-radius:50%;background:#ff4f6d}
-.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px)}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:2px solid var(--ink);margin-top:36px;padding-top:20px}
-.facts b{display:block;font:700 clamp(34px,5vw,58px)/1 "Barlow Condensed","Arial Narrow",sans-serif;color:var(--red)}
-.tint{background:var(--tint)}
-ul{margin:0;padding:0;list-style:none}
-.plain li{padding:12px 0;border-top:1px solid var(--line)}
-.tl{margin-top:26px}
-.ax,.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px}
-.ax{color:var(--mute);font-size:14px}.ax div:last-child{display:flex;justify-content:space-between}
-.row{padding:12px 0;border-top:1px solid var(--line);align-items:center}
-.row b{display:block;font-weight:600}.row span{color:var(--mute);font-size:15.5px;line-height:1.4;display:block}
-.trk{position:relative;height:30px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px calc(100%/15))}
-.trk i{position:absolute;top:8px;height:14px;background:var(--link)}.trk i.r{background:var(--red)}
-.trk em{position:absolute;top:3px;font-style:normal;font-size:14.5px;font-weight:600;white-space:nowrap}
-.key{color:var(--mute);font-size:15px}
-.key i{display:inline-block;width:22px;height:11px;margin:0 6px 0 0;background:var(--red)}.key i+i,.key .o{background:var(--link);margin-left:16px}
-.grp{margin-top:38px}.grp h3{margin-bottom:10px}
-details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr) 24px;gap:6px 20px;padding:16px 0;align-items:baseline}
-summary::-webkit-details-marker{display:none}
-summary b{font-weight:600;font-size:19px}summary:hover b{color:var(--link)}
-summary::after{content:"+";font-size:26px;line-height:1;color:var(--red);text-align:right}details[open] summary::after{content:"\2212"}
-.bd{padding:0 44px 22px 0;margin-left:calc((100% - 64px)*4/11 + 20px)}
-.bd li{padding:5px 0 5px 18px;position:relative}.bd li::before{content:"";position:absolute;left:0;top:15px;width:8px;height:2px;background:var(--red)}
-.bd p{margin:12px 0 0;color:var(--mute);font-size:15.5px}
-button{font:500 16px Barlow,Arial,sans-serif;color:var(--link);background:none;border:1.5px solid currentColor;min-height:44px;padding:0 16px;cursor:pointer}
-.foot{background:var(--blue);color:#fff}.foot a{color:#fff}
-.foot .big{font:600 clamp(24px,3.6vw,40px)/1.25 "Barlow Condensed","Arial Narrow",sans-serif;overflow-wrap:anywhere}
-@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{padding:0 0 22px 36px}.steps li::before{left:8px;right:auto;top:8px;bottom:-8px;width:2px;height:auto}.steps li:last-child::before{display:none}.steps li::after{top:3px}.two{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr);gap:16px}.row{grid-template-columns:minmax(0,1fr);gap:6px}.ax div:first-child{display:none}.ax{grid-template-columns:minmax(0,1fr)}summary{grid-template-columns:minmax(0,1fr) 24px}summary span{grid-row:2;grid-column:1/-1}.bd{margin-left:0;padding-right:0}}
-@media(prefers-reduced-motion:reduce){.dim{animation:none}html{scroll-behavior:auto}}
+html,body{height:100%}
+body{margin:0;background:var(--deep);color:var(--ink);font:17px/1.55 Barlow,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--cond);line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(38px,5vw,60px);font-weight:700}
+h3{font-size:27px;font-weight:600}
+p{margin:0 0 14px;max-width:66ch}
+ul,ol{margin:0;padding:0;list-style:none}
+a{color:#17509f;text-underline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1200px;margin:auto}
+.hand{font-family:var(--hand);line-height:1.35}
+/* sheet tabs */
+.top{position:sticky;top:0;z-index:20;background:var(--deep);padding-top:calc(10px + env(safe-area-inset-top,0px))}
+.top nav{display:flex;gap:3px;overflow-x:auto;scrollbar-width:none;max-width:1200px;margin:auto}
+.top nav::-webkit-scrollbar{display:none}
+.top a{flex:none;padding:11px 20px 10px;color:#d5e3f8;text-decoration:none;font:600 20px/1.2 var(--cond);background:#17407f;border-radius:9px 14px 0 0/11px 9px 0 0}
+.top a:nth-child(even){border-radius:13px 8px 0 0/9px 12px 0 0}
+.top a:hover{background:#2257a5;color:#fff}
+.top a[aria-current]{background:var(--paper);color:var(--ink)}
+.top a[href="#home"][aria-current],.top a[href="#agents"][aria-current]{background:var(--blue);color:#fff;box-shadow:inset 0 3px var(--pink)}
+main{perspective:1800px}
+.sheet{scroll-margin-top:90px;min-height:calc(100vh - 56px);transform-origin:50% 0}
+.sheet.turn{animation:turn .55s cubic-bezier(.2,.75,.25,1)}
+@keyframes turn{from{transform:rotateX(-16deg) translateY(-26px);opacity:.25}}
+.paper{background-color:var(--paper);background-image:linear-gradient(#dfe8f5 1px,transparent 1px),linear-gradient(90deg,#dfe8f5 1px,transparent 1px);background-size:32px 32px;padding-block:clamp(36px,5vw,68px)}
+/* home */
+.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden;min-height:min(860px,calc(100vh - 56px));display:flex}
+#mill{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.hero .in{margin:0 auto;position:relative;width:100%;padding-block:clamp(24px,4vw,56px);display:flex;flex-direction:column;pointer-events:none}
+.hero a,.hero button{pointer-events:auto}
+h1{font-size:clamp(74px,13vw,168px);font-weight:700;line-height:.84;letter-spacing:-.012em}
+.lead{font-size:clamp(19px,2vw,24px);line-height:1.4;margin-top:20px;max-width:30ch}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.go a{padding:11px 20px;font-weight:600;text-decoration:none;background:#fff;color:var(--ink);border-radius:3px 6px 4px 7px}
+.go a+a{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.go a:hover{background:#ffe3e8;color:var(--ink)}
+.cap{margin-top:auto;padding-top:32px;display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap;justify-content:space-between}
+.cap p{margin:0;font-size:18px;color:#e4eefc;max-width:34ch}
+.cap button{background:none;border:0;padding:10px 0;font:700 18px var(--hand);color:#fff;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.facts b{display:block;font:700 clamp(44px,6vw,76px)/1 var(--cond);color:var(--red)}
+.two{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,5vw,76px);margin-top:clamp(40px,6vw,80px)}
+.rule li{padding:13px 0;border-top:1.5px solid var(--ink)}.rule li+li{border-top:1px solid var(--line)}
+/* prints */
+.flt{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 30px}
+.flt button{min-height:44px;padding:6px 16px;background:#fff;border:1.5px solid var(--ink);border-radius:4px 7px 3px 6px;font-weight:500}
+.flt button[aria-pressed=true]{background:var(--ink);color:#fff}
+.wall{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:44px 30px;perspective:1400px}
+.pr{grid-column:span 4;background:none;border:0;padding:0;text-align:left;display:block;transform-style:preserve-3d}
+.pr.w{grid-column:span 8}.pr.h{grid-column:span 6}
+.pic{display:block;background:#fff;padding:8px 8px 9px;box-shadow:0 1px 2px #12233f40,0 14px 26px -12px #12233f70;position:relative;transform:rotate(var(--r)) rotateX(var(--x,0deg)) rotateY(var(--y,0deg));transition:transform .25s ease-out}
+.pic img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:0 0}
+.pic::before{content:"";position:absolute;width:92px;height:25px;top:-13px;left:calc(50% - 46px + var(--t));background:#f2d9a0cc;transform:rotate(calc(var(--r)*-3 + 1deg));clip-path:polygon(0 0,3% 25%,0 50%,3% 75%,0 100%,100% 100%,97% 75%,100% 50%,97% 25%,100% 0)}
+.pr:hover .pic,.pr:focus-visible .pic{--r:0deg}
+.pr strong{display:block;font:600 27px/1.1 var(--cond);margin:18px 0 4px}
+.pr:hover strong{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:4px}
+.pr span.s{display:block;color:var(--mute);line-height:1.45}
+.more{margin-top:60px}.more .li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr) auto;gap:4px 24px;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:16px 0}
+.more .li b{font-size:19px;font-weight:600}.more .li:hover b{color:var(--red)}.more .li i{font:700 17px var(--hand);color:var(--red)}
+dialog{border:0;padding:0;width:min(980px,calc(100vw - 24px));max-height:calc(100dvh - 32px);background:var(--paper);color:var(--ink);box-shadow:0 30px 90px #041230b0}
+dialog::backdrop{background:#071c40d9}
+dialog[open]{animation:pop .35s cubic-bezier(.2,.8,.3,1)}@keyframes pop{from{transform:perspective(1200px) rotateX(14deg) translateY(30px);opacity:0}}
+.dlg{padding:clamp(18px,3.5vw,40px)}
+.dlg .x{float:right;background:none;border:0;font:700 19px var(--hand);min-height:44px;padding:0 4px;color:var(--red);text-decoration:underline;text-underline-offset:4px}
+.dlg h3{font-size:clamp(32px,4.4vw,48px);margin-bottom:10px}
+.film{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:20px 0 8px}
+.film img{flex:0 0 100%;scroll-snap-align:start;width:100%;height:auto;aspect-ratio:16/10;border:1px solid var(--line)}
+.fb{display:flex;gap:18px}.fb button{background:none;border:0;min-height:44px;padding:0;font-weight:600;color:#17509f;text-decoration:underline;text-underline-offset:4px}
+.dash li{position:relative;padding:5px 0 5px 24px}.dash li::before{content:"";position:absolute;left:0;top:17px;width:13px;height:2.5px;background:var(--red);transform:rotate(-7deg);border-radius:2px}
+/* agents */
+#agents{background:var(--blue);color:#fff;padding-block:clamp(32px,4vw,56px)}
+#agents .lead{max-width:56ch;margin-top:14px}
+#agents .flt button{background:none;border-color:#9dbfee;color:#fff}#agents .flt button[aria-pressed=true]{background:#fff;color:var(--ink);border-color:#fff}
+.net{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:28px;align-items:start}
+.stage{position:relative;height:clamp(440px,54vw,600px);background:var(--deep);overflow:hidden;border-radius:4px 10px 5px 8px}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
+.stage span{position:absolute;left:0;top:0;font-size:14px;font-weight:500;white-space:nowrap;pointer-events:none;text-shadow:0 0 4px #061a3c,0 0 8px #061a3c}
+.stage span.c{font:700 20px var(--cond)}.stage span.m,.stage span.g{font:700 16px var(--hand)}.stage span.m{color:#ffe08a}.stage span.g{color:#ffa3b2}
+.side dt{font:600 21px var(--cond);margin-top:14px;display:flex;align-items:center;gap:9px}.side dt i{width:12px;height:12px;border-radius:50%;flex:none}
+.side dd{margin:2px 0 0;color:#d8e5f9;line-height:1.45}.side dl{margin:0}
+.parts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px;margin-top:22px}.parts h3{font-size:24px;border-bottom:3px solid var(--pink);padding-bottom:8px;margin-bottom:10px}.parts p{color:#d8e5f9;line-height:1.45}
+.flow{margin-top:44px}.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:18px}
+.steps li{position:relative;padding:36px 18px 0 0}
+.steps li::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:repeating-linear-gradient(90deg,#9dbfee 0 10px,transparent 10px 16px);background-size:16px 2px;animation:run 1s linear infinite}
+@keyframes run{to{background-position:16px 0}}
+.steps li:last-child::before{display:none}
+.steps li::after{content:"";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:#fff}.steps li.me::after{background:var(--pink)}
+.steps b{display:block;font-weight:600;font-size:19px}.steps span{display:block;color:#d8e5f9;font-size:16px;line-height:1.4;margin-top:3px}
+/* career */
+.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:22px;padding:13px 0;border-top:1px solid var(--line);align-items:center}
+.row b{font-weight:600;font-size:18px;display:block}.row div>span{color:var(--mute);font-size:16px;line-height:1.4;display:block}
+.trk{position:relative;height:30px}.trk i{position:absolute;top:7px;height:16px;background:#2257a5;border-radius:2px 4px 3px 5px;transform-origin:0 50%}.trk i.r{background:var(--red)}
+.turn .trk i{animation:gr .8s cubic-bezier(.2,.8,.3,1) backwards;animation-delay:calc(var(--i)*45ms)}@keyframes gr{from{transform:scaleX(0)}}
+.trk em{position:absolute;top:1px;font:700 18px var(--hand);white-space:nowrap}
+.key i{display:inline-block;width:24px;height:12px;background:var(--red);margin-right:8px}.key i.o{background:#2257a5;margin-left:18px}
+.big{font:600 clamp(28px,5vw,60px)/1.2 var(--cond);overflow-wrap:anywhere}
+.end{background:var(--deep);color:#c7d8f2;padding-block:22px;font-size:16px}
+@media(max-width:820px){.cap{padding-top:350px}.top a{padding:11px 14px 10px;font-size:19px}.facts,.two,.net,.parts{grid-template-columns:minmax(0,1fr)}.parts{gap:8px}.wall{gap:40px 16px}.pr,.pr.w,.pr.h{grid-column:1/-1}.more .li{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr);gap:5px}.steps{grid-template-columns:minmax(0,1fr)}.steps li{padding:0 0 22px 38px}.steps li::before{left:9px;right:auto;top:10px;bottom:-10px;width:2px;height:auto;background:#6e98d6;animation:none}.steps li::after{top:3px}.stage span{font-size:13px}.stage{height:460px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header class="hero band" id="top"><div class="in">
-<nav aria-label="Sections"><a href="#about">About</a><a href="#career">Career</a><a href="#systems">Systems</a><a href="#projects">Projects</a><a href="#training">Training</a><a href="#contact">Contact</a></nav>
-<h1>Rishi Raj</h1>
-<p class="lead">Mechanical engineer in Sunder Nagar, Himachal Pradesh. I run large field operations, train people for jobs and exams, and build software for institutes and local businesses.</p>
-</div>
-<svg class="ridge" viewBox="0 0 1200 380" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Himalayan ridges drawn as an engineering section, with a dimension line marked 15+ years">
-<g stroke="#fff" stroke-opacity=".13"><path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200M150 0V380M300 0V380M450 0V380M600 0V380M750 0V380M900 0V380M1050 0V380"/></g>
-<path d="M0 250C90 215 140 190 205 150L262 178 345 92 402 130 452 108 545 40 612 104 660 86 742 158 800 128 884 74 948 138 1010 118C1080 160 1140 178 1200 190V380H0Z" fill="#5f90d6"/>
-<path d="M345 92 402 130 385 150 362 134 340 158 318 121ZM545 40 612 104 588 122 560 96 536 128 512 100 500 73ZM884 74 948 138 918 142 890 114 866 138 838 104Z" fill="#fff"/>
-<path d="M0 300C110 262 170 236 250 226 330 216 380 262 470 244 560 226 620 188 700 200 790 214 850 262 940 246 1030 230 1110 226 1200 252V380H0Z" fill="#3b72c0"/>
-<path d="M0 346C140 306 240 312 350 300 470 288 540 322 660 306 790 288 880 300 980 312 1070 322 1130 310 1200 300V380H0Z" fill="#12386f"/>
-<g stroke="#fff" stroke-width="2" fill="#fff"><path d="M330 318V356M870 312V356" /><path class="dim" pathLength="1" d="M530 346H332"  fill="none"/><path class="dim" pathLength="1" d="M670 346H868" fill="none"/><path d="M332 346l16-5v10zM868 346l-16-5v10z" stroke="none"/></g>
-<text x="600" y="354" text-anchor="middle" fill="#fff" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-size="28" font-weight="600">15+ years</text>
-</svg></header>
+<header class="top pad"><nav aria-label="Pages"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#agents">Agents</a><a href="#career">Career</a><a href="#training">Training</a><a href="#contact">Contact</a></nav></header>
 <main>
-<section class="band" id="about"><div class="in"><div class="two"><div><h2>About</h2>
-<p>I have spent 15+ years in large-scale field operations and technical education. That work covers live election coverage, government digital programmes, public-health field research and skill surveys.</p>
-<p>Today I lead a training and consulting business, and build the software that runs it. The same approach now goes into tools for universities, distributors and shops.</p></div>
-<ul class="plain"><li><b>Newton Tech Consulting Services</b><br>Founder and Managing Director</li><li><b>CAD CAM Centre</b><br>Founder and Managing Director</li><li><b>CSC Academy, Sunder Nagar</b><br>Head of Branch</li></ul></div>
-<div class="facts"><div><b>1,00,000+</b>youth, students and professionals reached through training</div><div><b>500+</b>presentations and workshops, including keynotes and public sessions on cybersecurity and applied AI</div><div><b>68</b>constituencies covered live in the 2022 Himachal Pradesh Assembly election</div></div></div></section>
-<section class="band tint" id="career"><div class="in"><h2>Career, 2011 to 2025</h2><p class="key"><i></i>Election broadcast <i class="o"></i>Programmes, research and industry</p><div class="tl" id="tl"></div></div></section>
-<section class="band deep" id="systems"><div class="in"><h2>Three systems, step by step</h2><p class="keyp" style="margin-bottom:36px"><i></i>A person decides here. Software does the rest.</p><div class="flow"><h3>CAD CAM ERP and Agentic AI</h3><p>Follows a student from first enquiry to job.</p><ol class="steps" style="list-style:none;margin-bottom:0;padding-left:0"><li><b>Enquiry</b><span>An agent replies and follows up on WhatsApp</span></li><li class=me><b>Admission</b><span>Staff enrol the student in a batch</span></li><li><b>Classes and fees</b><span>Agents watch absences, dues and weekly test marks</span></li><li class=me><b>Certificate</b><span>An admin approves it before issue</span></li><li><b>Placement</b><span>An agent matches job openings to the student's course</span></li></ol></div><div class="flow"><h3>Election Candidate Data System</h3><p>Turns public candidate affidavits into a clean contact sheet for each state.</p><ol class="steps" style="list-style:none;margin-bottom:0;padding-left:0"><li><b>Collect</b><span>Downloads affidavits published by the Election Commission of India</span></li><li><b>Read</b><span>Pulls contacts from PDFs, with OCR for handwritten scans</span></li><li class=me><b>Verify</b><span>A person checks every uncertain reading</span></li><li><b>Organise</b><span>Builds an Excel sheet for each state</span></li><li class=me><b>Approve</b><span>Outreach drafts go out only after a yes</span></li></ol></div><div class="flow"><h3>Social Media Automation</h3><p>Produces short videos for YouTube, Instagram and Facebook.</p><ol class="steps" style="list-style:none;margin-bottom:0;padding-left:0"><li><b>Plan</b><span>A strategist agent picks the topics</span></li><li><b>Create</b><span>Script, voiceover, clips and captions</span></li><li><b>Check</b><span>Blocks copied posts, banned topics and unlicensed music</span></li><li class=me><b>Approve</b><span>A person reviews the finished video</span></li><li><b>Publish</b><span>Posts to each platform</span></li></ol></div></div></section>
-<section class="band" id="projects"><div class="in"><h2>Projects</h2><p>Software I have been building, on GitHub and offline. Open any project for what it does and how it is built. Some are live and others are still in development.</p><button id="all" type="button">Open all projects</button><div id="pj"></div></div></section>
-<section class="band tint" id="training"><div class="in two"><div><h2>Training</h2><ul class="plain"><li><b>Competitive exams</b><br>JE, Patwari, Steno, Police, Forest Guard, Army, CAPF, HP Class III including JOA, SSC CHSL and CGL, and central Group C</li><li><b>School tuition</b><br>Physics, Chemistry, Maths and Biology for +1 and +2; Maths and Science for classes 8 to 10</li><li><b>Workshops</b><br>Cybersecurity and applied AI</li></ul></div>
-<div><h2>Institutional MoUs</h2><ul class="plain"><li><b>Government Polytechnic College, Udaipur</b><br>2025</li><li><b>Government ITI, Joginder Nagar</b><br>2022</li><li><b>Jaypee University of Information Technology, Waknaghat</b><br>2013</li></ul></div></div></section>
+<section class="sheet" id="home">
+<div class="hero pad"><canvas id="mill" role="img" aria-label="A 3D Himalayan ridge being cut from a block by a milling tool"></canvas><div class="in">
+<h1>Rishi Raj</h1>
+<p class="lead">Mechanical engineer from Sunder Nagar, Himachal Pradesh. I run field operations, train people, and build AI agent systems that do real work.</p>
+<div class="go"><a href="#projects">See projects</a><a href="#agents">See the agents</a></div>
+<div class="cap"><p class="hand">I started in CAD/CAM, so my home page is a toolpath: a Himalayan ridge, cut from one block.</p><button id="again" type="button">Cut it again</button></div>
+</div></div>
+<div class="paper pad"><div class="in">
+<div class="facts"><div><b>1,00,000+</b>youth, students and professionals reached through training</div><div><b>500+</b>presentations and workshops, including public sessions on cybersecurity and applied AI</div><div><b>68</b>constituencies covered live in the 2022 Himachal Pradesh Assembly election</div></div>
+<div class="two"><div><h2>What I do</h2><p style="margin-top:16px">For 15+ years I have worked on operations that have to run in the field: live election coverage, government digital programmes, public-health research and skill surveys.</p><p>Now I lead a training and consulting business and build the software behind it. The same approach goes into tools for universities, distributors and shops.</p></div>
+<ul class="rule"><li><b>Newton Tech Consulting Services</b><br>Founder and Managing Director</li><li><b>CAD CAM Centre</b><br>Founder and Managing Director</li><li><b>CSC Academy, Sunder Nagar</b><br>Head of Branch</li></ul></div>
+</div></div></section>
+
+<section class="sheet paper pad" id="projects" hidden><div class="in"><h2>Projects</h2><p style="margin-top:12px">Pick any project to see its screens, what it does and what it is built with. Some are live and some are still in development. All screens show sample data.</p><div class="flt" id="pf"></div><div class="wall" id="wall"></div><div class="more" id="more"></div></div></section>
+
+<section class="sheet pad" id="agents" hidden><div class="in"><h2>Main agent, sub-agents, brains and memory</h2>
+<p class="lead">I build systems where one main agent splits the work, sub-agents each do one job, and a shared memory keeps them consistent. Pick a project to see how its team is wired.</p>
+<div class="flt" id="nf"></div>
+<div class="net"><div class="stage" id="stage"><canvas id="web" role="img" aria-label="3D diagram of the selected agent team. The same names are listed beside it."></canvas><div id="lab" aria-hidden="true"></div></div><div class="side" id="side" aria-live="polite"></div></div>
+<h2 style="margin-top:clamp(48px,7vw,90px)">The parts, and what I use each one for</h2>
+<div class="parts"><div><h3>Main agent</h3><p>Reads the request, decides who should handle it and puts the results together.</p></div><div><h3>Sub-agents</h3><p>Each has one job and only the tools for it, so a mistake stays small and easy to find.</p></div><div><h3>Brains</h3><p>A main brain holds the rules. Smaller brains hold the know-how for one area, such as fees or social posts.</p></div><div><h3>Memory</h3><p>Every decision and result is written down, so agents don't repeat work or forget what happened.</p></div><div><h3>Approval</h3><p>Sensitive steps, such as fee concessions and new course launches, wait for a person.</p></div></div>
+<div id="flows"></div></div></section>
+
+<section class="sheet paper pad" id="career" hidden><div class="in"><h2>Career, 2011 to 2025</h2><p class="key" style="margin:14px 0 24px"><i></i>Election broadcast <i class="o"></i>Programmes, research and industry</p><div id="tl"></div></div></section>
+
+<section class="sheet paper pad" id="training" hidden><div class="in"><h2>Training</h2><div class="two" style="margin-top:28px"><ul class="rule"><li><b>Competitive exams</b><br>JE, Patwari, Steno, Police, Forest Guard, Army, CAPF, HP Class III including JOA, SSC CHSL and CGL, and central Group C</li><li><b>School tuition</b><br>Physics, Chemistry, Maths and Biology for +1 and +2; Maths and Science for classes 8 to 10</li><li><b>Workshops</b><br>Cybersecurity and applied AI</li></ul><div><h3 style="margin-bottom:14px">Institutional MoUs</h3><ul class="rule"><li><b>Government Polytechnic College, Udaipur</b><br>2025</li><li><b>Government ITI, Joginder Nagar</b><br>2022</li><li><b>Jaypee University of Information Technology, Waknaghat</b><br>2013</li></ul></div></div></div></section>
+
+<section class="sheet paper pad" id="contact" hidden><div class="in"><h2>Contact</h2><p class="big" style="margin-top:26px;max-width:none"><a href="tel:+918988225537">89882-25537</a><br><a href="mailto:sharmarishiraj689@gmail.com">sharmarishiraj689@gmail.com</a></p><p>Bank of Baroda Building, Sunder Nagar, District Mandi, Himachal Pradesh</p><p><a href="https://github.com/rishu37-ux">GitHub: rishu37-ux</a></p><p class="hand" style="font-size:22px;margin-top:30px">Building something for an institute or a local business? Call me.</p></div></section>
 </main>
-<footer class="band foot" id="contact"><div class="in"><h2>Contact</h2><p class="big"><a href="tel:+918988225537">89882-25537</a><br><a href="mailto:sharmarishiraj689@gmail.com">sharmarishiraj689@gmail.com</a></p><p>Bank of Baroda Building, Sunder Nagar, District Mandi, Himachal Pradesh<br><a href="https://github.com/rishu37-ux">github.com/rishu37-ux</a></p></div></footer>
+<footer class="end pad"><div class="in">Rishi Raj, Sunder Nagar, Himachal Pradesh</div></footer>
+<dialog id="dlg" aria-labelledby="dt"><div class="dlg" id="db"></div></dialog>
+<script src="assets/three.min.js"></script>
 <script>
 {
-const T=[
-[2024,2025,'UNICEF Passport to Earning','Worked on the project'],
-[2024,2024,'Haryana election','Media command centre lead',1],
-[2023,2023,'Karnataka election','Media command centre lead',1],
-[2023,2023,'Soil Health Card digitisation','Worked on the Government of Haryana programme'],
-[2022,2023,'UNDP field research','CoWIN and U-WIN rollouts and albendazole distribution tracking in Mandi, Shimla, Solan and Kinnaur'],
-[2022,2022,'Himachal Pradesh Assembly election','Directed live coverage across all 68 constituencies with NBDA',1],
-[2020,2021,'BlackBuck','Telematics, and FASTag installation on commercial vehicles in 2020'],
-[2019,2022,'PMGDISHA, MeitY','District-level implementation work in Mandi; 8,000+ rural citizens certified'],
-[2019,2021,'7th Economic Census, MoSPI','Led field operations in Mandi with 30 to 40 enumerators'],
-[2018,2018,'Rajasthan election','Media command centre lead',1],
-[2018,2018,'HPKVN and LabourNet','Lead field researcher, skill-demand survey across 10 Himachal Pradesh districts'],
-[2017,2017,'Paytm Payments Bank','Business correspondent'],
-[2012,2017,'CAD/CAM franchise roles',''],
-[2011,2011,'K.J. Forgings','Assistant design engineer']];
-const pc=y=>(y-2011)/15*100;
-tl.innerHTML='<div class="ax"><div></div><div><span>2011</span><span>2025</span></div></div>'+T.map(([a,b,n,d,r])=>{const right=b<2020,lab=a==b?a:a+'\u2013'+String(b).slice(2);
-return `<div class="row"><div><b>${n}</b><span>${d}</span></div><div class="trk"><i class="${r?'r':''}" style="left:${pc(a)}%;width:${(b-a+1)/15*100}%"></i><em style="${right?`left:calc(${pc(b+1)}% + 8px)`:`right:calc(${100-pc(a)}% + 8px)`}">${lab}</em></div></div>`}).join('');
-const G='https://github.com/rishu37-ux/';
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches,GH='https://github.com/rishu37-ux/';
+/* ---------- projects ---------- */
 const P=[
-['Education',[
-['CAD CAM ERP and Agentic AI','The system behind my own institutes: websites, ERP and a team of AI agents.',['Student admissions, batches, fees, attendance, certificates, placement and grievances, with a login for each role','AI agents handle WhatsApp follow-ups, fee reminders, absence alerts, course doubts, weekly skill tests and job matching','Social posts, ads and other outgoing content wait for approval','Staff, student and parent portals'],'React, Express and PostgreSQL, with a Node.js and SQLite agents portal',null,[['CAD CAM Centre website','https://cadcamcenter.co.in'],['Newton Academy website','https://newtonacademy.co.in']]],
-['Digital University ERP and LMS','One system for a university and its colleges.',['Admissions, exams, results and certificates in one place','Separate logins for university, college, staff and students'],'React, TypeScript and Express'],
-['HP TechEdu HRMS','HR and payroll for government technical institutions.',['Employee master with full service history','Biometric-device attendance, timetable and lecture-delivery log','Leave, transfers, joining time and deputation','Payroll with pay matrix, DA, HRA and TA rates, pension scheme and payslips, plus an audit log'],'React, TypeScript, Express and Prisma'],
-['Question Bank for NEET, JEE, CUET and NDA','Generates exam questions, checks them with several AI models, then sends them to a teacher.',['No question counts as verified until a teacher approves it','A verifier recomputes the answer, and a second check tests every option independently','Physics is the pilot subject, with 21 question templates for classes 9 to 12'],'Python standard library, with free AI model APIs']]],
-['Business tools',[
-['Social Media Automation','An agent team that plans, makes and publishes short videos for YouTube, Instagram and Facebook.',['Strategist and creator agents prepare each post, and a person approves it before publishing','Voiceover, captions, b-roll and music, with Hindi support','Automatic checks block engagement bait, copied posts and unlicensed music'],'Python, LangGraph, FFmpeg and Next.js','Social-Media-Automation'],
-['Local Business Growth OS','One portal for a shop to run billing, stock, customers and marketing. In development.',['Starts with mobile and electronics shops, and can extend to other trades','Billing, IMEI-level inventory, GST invoices and customer ledger','Each shop sees only its own data, and AI proposals need approval'],'TypeScript, PostgreSQL','Local_Business_Growth_OS_Master_Development'],
-['B2B and B2C Pharma Suite','Dashboard for a medical distributor, with an ordering portal for chemists.',['Batch-wise stock, with earliest-expiry stock sold first','Chemist onboarding with drug licences, GSTIN and credit limits','Reads supplier bills from a photo or PDF with AI'],'HTML, CSS, JavaScript and Node.js','B2B-B2C-Pharma-Suite'],
-['Sales and Distribution ERP','Order and dispatch management for a manufacturing company.',['Orders, dispatch, receipts and credit tracking','Reports for the sales team'],'React, Express and PostgreSQL'],
-['Balance Sheet Studio','Double-entry accounts and financial statements for any business, in Hindi and English.',['Trial balance, profit and loss, and balance sheet, with Excel import and export','Eight business templates for proprietors, partnerships and companies','Splits GST automatically and refuses entries that do not balance'],'HTML, CSS and JavaScript; runs in the browser','BALANCE-SHEETS'],
-["The Engineer's Associate Document Maker",'Makes business PDFs on company letterhead from a phone.',['Quotation, purchase order, proforma invoice and tax invoice','Handles CGST, SGST and IGST, and shares by WhatsApp or email'],'JavaScript and jsPDF','The-Engineer-s-Associate'],
-['PJP Visit Calendar','Monthly visit planner for a field sales officer.',['Records places, remarks and holidays, and counts days per place','Works offline on a phone and exports an Excel report'],'Installable web app, plus a Google Apps Script version','PJP-Suraj']]],
-['Election management',[
-['Election War Room','A campaign control room for a single assembly constituency. In development.',['War-room portal for the campaign team','Field app that keeps working without a network','Backed by a detailed project report and budget workbook'],'an offline build, kept off GitHub'],
-['Election Candidate Data System','Reads public candidate affidavits and builds verified contact sheets, state by state.',['Covers 14 states and union territories, and resumes where it stopped','Separate agents download, read and export at the same time','OCR handles handwritten scans on the processor or graphics card, and a person checks unclear results'],'Python, OCR and SQLite'],
-['Newton Tech Election Outreach','Plans when and how to approach candidates for election management work.',['Keeps an Assembly, Lok Sabha and municipal election calendar','Drafts personalised Hinglish messages for email and WhatsApp','Nothing is sent without approval'],'Python']]],
-['Lead and outreach agents',[
-['BuildConnect AI','Finds and manages architect, structural engineer and contractor leads in Punjab and Himachal Pradesh.',['Agents plan searches and read public websites, respecting robots.txt and rate limits','Dashboard with search, assignment, export and opt-out requests','Role-based access and an audit log'],'Python, Node.js, PostgreSQL and React','BuildConnect-AI'],
-['HP B2B Growth Engine','Multi-agent market research and outreach for businesses across 12 Himachal Pradesh districts.',['Finds businesses, audits their websites and writes a priced growth proposal','A reviewer approves before first contact, and a scheduler books the meeting'],'LangGraph, n8n, PostgreSQL and Claude']]],
-['Markets and trading',[
-['TradeBrain','Trading research and IPO analysis for the Indian market, for learning and paper trading.',['Trade plans with risk, position size and Indian charges','A council of 15 agents debates each IPO or share','Backtesting, alerts and a daily brief'],'Python and Claude skills','IPO'],
-['Agentic Crypto Dashboard','Runs a trade from entry to exit once you set the levels.',['Watches entry, stop-loss and target around the clock','Repeats the order after a stop-loss, up to three trades'],'Python and FastAPI','Auto-Crypto-Trading'],
-['AirDropNexus and X automation','Finds and tracks crypto airdrop campaigns, with an automation worker for X.',['A background worker follows airdrop campaigns on X around the clock','Wallet and campaign records with activity history','Connects to X through its official sign-in, and encrypts stored keys'],'Node.js, Express and PostgreSQL','AirdropNexus.AI']]]];
-pj.innerHTML=P.map(([g,l])=>`<div class="grp"><h3>${g}</h3>${l.map(([n,s,f,b,r,x])=>`<details><summary><b>${n}</b><span>${s}</span></summary><div class="bd"><ul>${f.map(i=>`<li>${i}</li>`).join('')}</ul><p>${b.includes("offline")?"This is an offline build, kept off GitHub":"Built with "+b}.</p><p>${r?`<a href="${G+r}">View code on GitHub</a>`:(b.includes('offline')?'':'The code is private.')}${(x||[]).map(([t,u])=>` &nbsp; <a href="${u}">${t}</a>`).join('')}</p></div></details>`).join('')}</div>`).join('');
-const D=[...document.querySelectorAll('details')],B=document.getElementById('all');
-B.onclick=()=>{const o=!D.every(d=>d.open);D.forEach(d=>d.open=o)};
-D.forEach(d=>d.addEventListener('toggle',()=>{B.textContent=D.every(d=>d.open)?'Close all projects':'Open all projects'}));
+{g:'Education',n:'CAD CAM ERP and Agentic AI',s:'The system behind my own institutes: websites, ERP and a team of AI agents.',i:['cadcam-site','cadcam-erp','agents-portal','agents-growth'],c:'w',f:['Admissions, batches, fees, attendance, certificates, placement and grievances, with a login for each role','AI agents handle WhatsApp follow-ups, fee reminders, absence alerts, course doubts, weekly skill tests and job matching','Fee concessions and new course launches wait for approval','Staff, student and parent portals'],b:'React, Express and PostgreSQL, with a Node.js and SQLite agents portal',x:[['CAD CAM Centre website','https://cadcamcenter.co.in'],['Newton Academy website','https://newtonacademy.co.in']]},
+{g:'Education',n:'Question Bank for NEET, JEE, CUET and NDA',s:'Writes exam questions, checks them with several AI models, then sends them to a teacher.',i:['question-bank'],f:['No question counts as verified until a teacher approves it','A verifier recomputes the answer, and a second check tests every option independently','Physics is the pilot subject, with 21 question templates for classes 9 to 12'],b:'Python standard library, with free AI model APIs'},
+{g:'Business',n:'Social Media Automation',s:'An agent team that plans, makes and publishes short videos.',i:['social-dashboard','social-agents','social-funnels'],r:'Social-Media-Automation',f:['Strategist and creator agents prepare each post for YouTube, Instagram and Facebook','Voiceover, captions, b-roll and music, with Hindi support','Automatic checks block engagement bait, copied posts and unlicensed music','A person approves before anything is published'],b:'Python, LangGraph, FFmpeg and Next.js'},
+{g:'Markets',n:'TradeBrain',s:'15 agents debate every IPO and share before giving a view. For learning and paper trading.',i:['tradebrain-agents','tradebrain-ipo','tradebrain-market'],r:'IPO',c:'w',f:['Specialist agents advise, confirm, challenge or veto each other, and a chief advisor sums up','Trade plans with risk, position size and Indian charges','Backtesting, alerts and a daily brief','A learning tool, not financial advice'],b:'Python and Claude skills'},
+{g:'Business',n:'B2B and B2C Pharma Suite',s:'Dashboard for a medical distributor, with an ordering portal for chemists.',i:['pharma'],r:'B2B-B2C-Pharma-Suite',c:'h',f:['Batch-wise stock, with earliest-expiry stock sold first','Chemist onboarding with drug licences, GSTIN and credit limits','Reads supplier bills from a photo or PDF with AI'],b:'HTML, CSS, JavaScript and Node.js'},
+{g:'Outreach',n:'BuildConnect AI',s:'Finds and manages architect, engineer and contractor leads in Punjab and Himachal Pradesh.',i:['buildconnect'],r:'BuildConnect-AI',c:'h',f:['Agents plan searches and read public websites, respecting robots.txt and rate limits','Dashboard with search, assignment, export and opt-out requests','Role-based access and an audit log'],b:'Python, Node.js, PostgreSQL and React'},
+{g:'Markets',n:'Agentic Crypto Dashboard',s:'Four brains run a trade from entry to exit once you set the levels.',i:['crypto'],r:'Auto-Crypto-Trading',f:['Separate brains check inputs, watch the entry, watch the exit and decide whether to repeat','Every thought and decision goes into one main memory','Stops after three trades at most'],b:'Python and FastAPI'},
+{g:'Markets',n:'AirDropNexus and X automation',s:'Finds and tracks crypto airdrop campaigns, with an automation worker for X.',i:['airdropnexus'],r:'AirdropNexus.AI',f:['A background worker follows airdrop campaigns on X','Wallet and campaign records with activity history','Connects to X through its official sign-in'],b:'Node.js, Express and PostgreSQL'},
+{g:'Business',n:'Balance Sheet Studio',s:'Double-entry accounts and financial statements for any business, in Hindi and English.',i:['balance-dashboard','balance-sheet'],r:'BALANCE-SHEETS',f:['Trial balance, profit and loss, and balance sheet, with Excel import and export','Eight business templates','Splits GST automatically and refuses entries that do not balance'],b:'HTML, CSS and JavaScript; runs in the browser'},
+{g:'Business',n:"The Engineer's Associate Document Maker",s:'Makes business PDFs on company letterhead from a phone.',i:['document-maker'],r:'The-Engineer-s-Associate',c:'h',f:['Quotation, purchase order, proforma invoice and tax invoice','Handles CGST, SGST and IGST'],b:'JavaScript and jsPDF'},
+{g:'Business',n:'PJP Visit Calendar',s:'Monthly visit planner for a field sales officer.',i:['visit-calendar'],r:'PJP-Suraj',c:'h',f:['Records places, remarks and holidays, and counts days per place','Works offline on a phone and exports an Excel report'],b:'Installable web app, plus a Google Apps Script version'},
+{g:'Elections',n:'Election War Room',s:'A campaign control room for a single assembly constituency. In development.',f:['War-room portal for the campaign team','Field app that keeps working without a network','Backed by a detailed project report and budget workbook'],o:1},
+{g:'Elections',n:'Election Candidate Data System',s:'Reads public candidate affidavits and builds verified contact sheets, state by state.',f:['Covers 14 states and union territories, and resumes where it stopped','Separate agents download, read and export at the same time','OCR reads handwritten scans, and a person checks unclear results'],b:'Python, OCR and SQLite'},
+{g:'Elections',n:'Newton Tech Election Outreach',s:'Plans when and how to approach candidates for election management work.',f:['Keeps an Assembly, Lok Sabha and municipal election calendar','Drafts personalised Hinglish messages for email and WhatsApp','Nothing is sent without approval'],b:'Python'},
+{g:'Education',n:'Digital University ERP and LMS',s:'One system for a university and its colleges.',f:['Admissions, exams, results and certificates in one place','Separate logins for university, college, staff and students'],b:'React, TypeScript and Express'},
+{g:'Education',n:'HP TechEdu HRMS',s:'HR and payroll for government technical institutions.',f:['Employee master with full service history','Biometric-device attendance, timetable and lecture-delivery log','Leave, transfers, deputation and payroll, with an audit log'],b:'React, TypeScript, Express and Prisma'},
+{g:'Business',n:'Local Business Growth OS',s:'One portal for a shop to run billing, stock, customers and marketing. In development.',r:'Local_Business_Growth_OS_Master_Development',f:['Starts with mobile and electronics shops, and can extend to other trades','Billing, IMEI-level inventory, GST invoices and customer ledger','Each shop sees only its own data, and AI proposals need approval'],b:'TypeScript and PostgreSQL'},
+{g:'Business',n:'Sales and Distribution ERP',s:'Order and dispatch management for a manufacturing company.',f:['Orders, dispatch, receipts and credit tracking','Reports for the sales team'],b:'React, Express and PostgreSQL'},
+{g:'Outreach',n:'HP B2B Growth Engine',s:'Multi-agent market research and outreach across 12 Himachal Pradesh districts.',f:['Finds businesses, audits their websites and writes a priced growth proposal','A reviewer approves before first contact, and a scheduler books the meeting'],b:'LangGraph, n8n, PostgreSQL and Claude'}];
+const R=[-1.1,.8,-.5,1.2,-.8,.6,1,-1.2,.7,-.6,.9],img=(k,n)=>`<img src="assets/${k}.webp" width="1280" height="800" loading="lazy" alt="Screen from ${n}">`;
+const G=['All','Education','Business','Elections','Outreach','Markets'];
+const wall=g=>{const l=P.map((p,k)=>[p,k]).filter(([p])=>g=='All'||p.g==g),a=l.filter(([p])=>p.i),b=l.filter(([p])=>!p.i);
+$('pf').innerHTML=G.map(x=>`<button type="button" aria-pressed="${x==g}" data-g="${x}">${x}</button>`).join('');
+$('wall').innerHTML=a.map(([p,k],i)=>`<button type="button" class="pr ${g=='All'?p.c||'':a.length<3?'h':''}" data-k="${k}"><span class="pic" style="--r:${R[i%11]}deg;--t:${(i*37)%70-35}px">${img(p.i[0],p.n)}</span><strong>${p.n}</strong><span class="s">${p.s}</span></button>`).join('');
+$('more').innerHTML=(b.length?'<h3 style="margin-bottom:14px">Private or behind-the-scenes work</h3>':'')+b.map(([p,k])=>`<button type="button" class="li" data-k="${k}"><b>${p.n}</b><span>${p.s}</span><i>Details</i></button>`).join('');$('more').style.marginTop=a.length?'':'0'};
+wall('All');
+$('pf').onclick=e=>{const g=e.target.dataset.g;if(g){wall(g);document.querySelector(`#pf [data-g="${g}"]`).focus()}};
+$('projects').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const p=P[b.dataset.k];
+$('db').innerHTML=`<button class="x" type="button" data-x>Close</button><h3 id="dt">${p.n}</h3><p>${p.s}</p>${p.i?`<div class="film" id="film" tabindex="0" aria-label="Screens">${p.i.map(k=>img(k,p.n)).join('')}</div>${p.i.length>1?`<div class="fb"><button type="button" data-m="-1">Previous screen</button><button type="button" data-m="1">Next screen</button></div>`:''}`:''}<ul class="dash" style="margin:14px 0">${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><p>${p.o?'Built offline and kept off GitHub.':`Built with ${p.b}.`}</p><p>${[...(p.x||[]),...(p.r?[['Code on GitHub',GH+p.r]]:[])].map(([t,u])=>`<a href="${u}">${t}</a>`).join(' &nbsp; ')}</p>`;
+$('dlg').showModal();$('dlg').scrollTop=0});
+$('dlg').onclick=e=>{if(e.target==$('dlg')||e.target.dataset.x!==undefined)$('dlg').close();const m=+e.target.dataset.m;if(m)$('film').scrollBy({left:m*$('film').clientWidth,behavior:still?'auto':'smooth'})};
+if(!still&&matchMedia('(hover:hover)').matches)$('wall').addEventListener('pointermove',e=>{const c=e.target.closest('.pr');document.querySelectorAll('.pic').forEach(x=>{if(!c||x!=c.firstElementChild){x.style.setProperty('--x','0deg');x.style.setProperty('--y','0deg')}});if(!c)return;const k=c.firstElementChild,b=c.getBoundingClientRect();k.style.setProperty('--y',((e.clientX-b.left)/b.width-.5)*13+'deg');k.style.setProperty('--x',-((e.clientY-b.top)/b.height-.5)*11+'deg')});
+/* ---------- career ---------- */
+const T=[[2024,2025,'UNICEF Passport to Earning','Worked on the project'],[2024,2024,'Haryana election','Media command centre lead',1],[2023,2023,'Karnataka election','Media command centre lead',1],[2023,2023,'Soil Health Card digitisation','Worked on the Government of Haryana programme'],[2022,2023,'UNDP field research','CoWIN and U-WIN rollouts and albendazole distribution tracking in Mandi, Shimla, Solan and Kinnaur'],[2022,2022,'Himachal Pradesh Assembly election','Directed live coverage across all 68 constituencies with NBDA',1],[2020,2021,'BlackBuck','Telematics, and FASTag installation on commercial vehicles in 2020'],[2019,2022,'PMGDISHA, MeitY','District-level implementation work in Mandi; 8,000+ rural citizens certified'],[2019,2021,'7th Economic Census, MoSPI','Led field operations in Mandi with 30 to 40 enumerators'],[2018,2018,'Rajasthan election','Media command centre lead',1],[2018,2018,'HPKVN and LabourNet','Lead field researcher, skill-demand survey across 10 Himachal Pradesh districts'],[2017,2017,'Paytm Payments Bank','Business correspondent'],[2012,2017,'CAD/CAM franchise roles',''],[2011,2011,'K.J. Forgings','Assistant design engineer']],pc=y=>(y-2011)/15*100;
+$('tl').innerHTML=T.map(([a,b,n,d,r],i)=>`<div class="row" style="--i:${i}"><div><b>${n}</b><span>${d}</span></div><div class="trk"><i class="${r?'r':''}" style="left:${pc(a)}%;width:${(b-a+1)/15*100}%"></i><em style="${b<2020?`left:calc(${pc(b+1)}% + 8px)`:`right:calc(${100-pc(a)}% + 8px)`}">${a==b?a:a+'\u2013'+String(b).slice(2)}</em></div></div>`).join('');
+/* ---------- agent teams ---------- */
+const N=[
+{n:'CAD CAM ERP',c:'Orchestrator',a:['Enquiry','Admission','Fees','Attendance','CAD doubts','Skill test','Job finder','Social planner','Certificates'],m:'Shared database',g:'MD approval',t:'Routes each event to the right agent, from a new enquiry to a job match.',b:'Holds students, fees and results. 13 separate brain files, such as money, academics and social, guide every change made to the system.'},
+{n:'TradeBrain',c:'Chief advisor',a:['Market mood','Sector rotation','Smart money','News','Coach','Chart reader','Momentum','Crowd watcher','Backtester','IPO analyst','Listing strategist','Time machine',"Devil's advocate"],m:'Trading brain',g:'Risk officer veto',t:'Weighs every agent\u2019s vote and writes the final view.',b:'Rules, playbook, market knowledge and lessons learned, updated after each review.'},
+{n:'Crypto Dashboard',c:'Engine',a:['Input brain','Entry brain','Exit brain','Repeat brain','Order agent'],m:'Main brain memory',g:'Three-trade limit',t:'Runs around the clock and wakes the right brain at each step.',b:'One brain per step: check inputs, watch entry, watch exit, decide whether to repeat.'},
+{n:'Social Media',c:'Autopilot',a:['Strategist','Creator','Clipper','Rules check','Publisher'],m:'Brand brain',g:'Your approval',t:'Keeps the pipeline full and retries failed work.',b:'Results flow back into the next plan, so the strategist learns what worked.'},
+{n:'BuildConnect AI',c:'Campaign orchestrator',a:['Discovery','Lead agent 1','Lead agent 2','Lead agent 3'],m:'Lead database',g:'Opt-out list',t:'Starts the team, tracks progress and stops when searches dry up.',b:'The discovery agent plans and ranks. Lead agents read one website each, in parallel.'}];
+/* ---------- step flows ---------- */
+$('flows').innerHTML=[['Student journey in the CAD CAM ERP',[['Enquiry','An agent replies and follows up on WhatsApp'],['Admission','Staff enrol the student in a batch',1],['Classes and fees','Agents watch absences, dues and test marks'],['Certificate','An admin approves it before issue',1],['Placement','An agent matches openings to the course']]],['Election candidate data',[['Collect','Downloads affidavits published by the Election Commission of India'],['Read','Pulls contacts from PDFs, with OCR for handwriting'],['Verify','A person checks every uncertain reading',1],['Organise','Builds an Excel sheet for each state'],['Approve','Outreach goes out only after a yes',1]]]].map(([h,s],i)=>`<div class="flow"><h3>${h}</h3>${i?'':'<p class="hand" style="color:#ffb3c0;font-size:18px;margin:6px 0 0">Pink dots are where a person decides.</p>'}<ol class="steps">${s.map(([a,b,m])=>`<li${m?' class="me"':''}><b>${a}</b><span>${b}</span></li>`).join('')}</ol></div>`).join('');
+/* ---------- 3D ---------- */
+let mill=null,web=null;const has3=!!window.THREE;
+const mk=c=>{const r=new THREE.WebGLRenderer({canvas:c,antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio||1,2));return r};
+const fit=(r,cam,c)=>{const w=c.clientWidth,h=c.clientHeight;if(!w||!h)return 0;const s=r.getSize(new THREE.Vector2());if(s.x!=w||s.y!=h){r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}return w};
+const buildMill=()=>{const cv=$('mill'),r=mk(cv),sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(32,1,.1,100),nx=132,nz=56,W=15,D=7,H=3.5;
+const fr=x=>x-Math.floor(x),hs=(a,b)=>fr(Math.sin(a*127.1+b*311.7)*43758.5),ns=(x,y)=>{const i=Math.floor(x),j=Math.floor(y);let u=x-i,v=y-j;u=u*u*(3-2*u);v=v*v*(3-2*v);return(hs(i,j)*(1-u)+hs(i+1,j)*u)*(1-v)+(hs(i,j+1)*(1-u)+hs(i+1,j+1)*u)*v};
+const hgt=(x,z)=>{let s=0,a=.6,f=.5;for(let k=0;k<4;k++){const q=1-Math.abs(2*ns(x*f+7.3,z*f+k*9.1)-1);s+=q*q*a;a*=.4;f*=2.03}const back=Math.exp(-Math.pow((z+1.3)/2.1,2)),pk=.6*Math.exp(-Math.pow((x-1.6)/1.5,2))+.42*Math.exp(-Math.pow((x+3.4)/1.7,2))+.36*Math.exp(-Math.pow((x-5.3)/1.2,2));return Math.min(H-.08,.3+s*(.75+1.5*back)+pk*back*2.1)};
+const cx=nx+3,cz=nz+3,pos=new Float32Array(cx*cz*3),col=new Float32Array(cx*cz*3),fin=new Float32Array(cx*cz),idx=[];
+const C=(v)=>new THREE.Color(v),lo=C('#2a62b5'),mi=C('#7fb0ec'),sn=C('#ffffff'),st=C('#2f66b4'),t=new THREE.Color();
+for(let j=0;j<cz;j++)for(let i=0;i<cx;i++){const k=j*cx+i,I=Math.min(nx,Math.max(0,i-1)),J=Math.min(nz,Math.max(0,j-1)),x=(I/nx-.5)*W,z=(.5-J/nz)*D,e=i==0||j==0||i==cx-1||j==cz-1;pos[k*3]=x;pos[k*3+2]=z;fin[k]=e?-.5:hgt(x,z);if(i<cx-1&&j<cz-1){const a=k,b=k+1,c=k+cx,d=c+1;idx.push(a,c,b,b,c,d)}}
+const geo=new THREE.BufferGeometry(),pa=new THREE.BufferAttribute(pos,3),ca=new THREE.BufferAttribute(col,3);geo.setAttribute('position',pa);geo.setAttribute('color',ca);geo.setIndex(idx);
+const grp=new THREE.Group();sc.add(grp);grp.add(new THREE.Mesh(geo,new THREE.MeshStandardMaterial({vertexColors:true,flatShading:true,roughness:.72,metalness:.12,side:THREE.DoubleSide})));
+sc.add(new THREE.HemisphereLight('#cfe2ff','#0a2857',.75));const su=new THREE.DirectionalLight('#fff',1.05);su.position.set(-6,8,5);sc.add(su);
+const gr=new THREE.GridHelper(44,44,'#4f82cb','#285aa3');gr.position.y=-.52;grp.add(gr);
+const tool=new THREE.Group(),steel=new THREE.MeshStandardMaterial({color:'#e9eef6',metalness:.55,roughness:.3}),cy=(a,b,h,y,m)=>{const q=new THREE.Mesh(new THREE.CylinderGeometry(a,b,h,22),m);q.position.y=y;tool.add(q)};
+cy(.13,.13,1.5,.75,steel);cy(.36,.24,.5,1.7,steel);cy(.52,.52,1.3,2.55,new THREE.MeshStandardMaterial({color:'#d3203e',roughness:.5}));grp.add(tool);
+const NT=900,tp=new Float32Array(NT*3),tg=new THREE.BufferGeometry();tg.setAttribute('position',new THREE.BufferAttribute(tp,3));const tl=new THREE.Line(tg,new THREE.LineBasicMaterial({color:'#ff6a82'}));tl.frustumCulled=false;grp.add(tl);
+const paint=k=>{const y=fin[k];t.copy(lo).lerp(mi,Math.min(1,Math.max(0,y/2.1)));if(y>2.05)t.lerp(sn,Math.min(1,(y-2.05)/.28));col[k*3]=t.r;col[k*3+1]=t.g;col[k*3+2]=t.b;pos[k*3+1]=y};
+let row=0,done=false,n=0;const stock=()=>{for(let k=0;k<fin.length;k++){pos[k*3+1]=fin[k]<0?-.5:H*.86;col[k*3]=st.r;col[k*3+1]=st.g;col[k*3+2]=st.b}row=0;done=false;n=0;tool.visible=tl.visible=true};
+const cutTo=q=>{for(let j=Math.floor(row);j<=Math.min(nz,Math.floor(q));j++){const f=j<Math.floor(q)?1:q-j;for(let i=0;i<cx;i++){const u=i/(cx-1),p=j%2?1-u:u;if(p<=f){paint((j+1)*cx+i);if(j==0)paint(i);if(j==nz)paint((j+2)*cx+i)}}}row=q;pa.needsUpdate=ca.needsUpdate=true};
+stock();if(still){cutTo(nz+1);done=true}else cutTo(24.4);if(still)tool.visible=tl.visible=false;
+let mx=0,my=0,sx=0,sy=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+$('again').onclick=()=>{stock();cutTo(still?nz+1:.1);if(still){tool.visible=tl.visible=false;done=true}};
+return(dt,tm)=>{const w=fit(r,cam,cv);if(!w)return;
+if(!done){cutTo(Math.min(nz+1,row+dt*4.4));const j=Math.min(nz,Math.floor(row)),f=row-Math.floor(row),u=j%2?1-f:f,x=(u-.5)*W,z=(.5-j/nz)*D,y=hgt(x,z);tool.position.set(x,y,z);if(n==NT){tp.copyWithin(0,3);n--}tp[n*3]=x;tp[n*3+1]=y+.03;tp[n*3+2]=z;n++;tg.setDrawRange(0,n);tg.attributes.position.needsUpdate=true;if(row>=nz+1)done=true}
+else if(tool.visible){tool.position.y+=dt*3;if(tool.position.y>9)tool.visible=tl.visible=false}
+sx+=(mx-sx)*.05;sy+=(my-sy)*.05;const a=(still?.1:Math.sin(tm*.1)*.28)+sx*.7,nar=cam.aspect<1,d=nar?37:25;cam.position.set(Math.sin(a)*d,(nar?13:10)+sy*3,Math.cos(a)*d);cam.lookAt(0,nar?4.4:2.1,0);if(nar)cam.clearViewOffset();else cam.setViewOffset(w,cv.clientHeight,-w*.17,-cv.clientHeight*.04,w,cv.clientHeight);r.render(sc,cam)}};
+const buildWeb=()=>{const cv=$('web'),r=mk(cv),sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(38,1,.1,100),g=new THREE.Group();sc.add(g);sc.add(new THREE.HemisphereLight('#fff','#173f80',.9));const l=new THREE.DirectionalLight('#fff',.8);l.position.set(4,7,6);sc.add(l);cam.position.set(0,2.4,13);cam.lookAt(0,0,0);
+let nodes=[],pul=[],ry=0,rx=0,drag=null;const V=new THREE.Vector3(),mat=c=>new THREE.MeshStandardMaterial({color:c,roughness:.45,metalness:.15,flatShading:true});
+const set=o=>{while(g.children.length){const c=g.children.pop();c.geometry&&c.geometry.dispose()}nodes=[];pul=[];$('lab').innerHTML='';
+const add=(p,s,c,t,k,geo)=>{const m=new THREE.Mesh(geo||new THREE.IcosahedronGeometry(s,1),mat(c));m.position.copy(p);g.add(m);const e=document.createElement('span');e.textContent=t;e.className=k;$('lab').append(e);nodes.push({m,e,s});return p};
+const o0=new THREE.Vector3(),lk=(a,b,c,rv)=>{g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([a,b]),new THREE.LineBasicMaterial({color:c,transparent:true,opacity:.65})));const p=new THREE.Mesh(new THREE.SphereGeometry(.07,10,8),new THREE.MeshBasicMaterial({color:c}));g.add(p);pul.push({p,a,b,o:Math.random(),rv,v:.28+Math.random()*.2})};
+add(o0,.72,'#ffffff',o.c,'c');const M=add(new THREE.Vector3(0,-3.1,0),1,'#f0b93a',o.m,'m',new THREE.CylinderGeometry(.75,.75,.55,28)),K=add(new THREE.Vector3(0,3.1,0),1,'#ff5a75',o.g,'g',new THREE.OctahedronGeometry(.55));lk(o0,M,'#f0b93a');lk(o0,K,'#ff6a82');
+o.a.forEach((t,i)=>{const q=i/o.a.length*Math.PI*2,p=new THREE.Vector3(Math.cos(q)*4,((i%3)-1)*.95,Math.sin(q)*3.6);add(p,.36,'#6fa8f2',t,'');lk(o0,p,'#9dbfee',i%2);g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([p,M]),new THREE.LineBasicMaterial({color:'#f0b93a',transparent:true,opacity:.2})))})};
+cv.onpointerdown=e=>{drag=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId)};cv.onpointermove=e=>{if(drag){ry+=(e.clientX-drag[0])*.008;rx=Math.max(-.6,Math.min(.6,rx+(e.clientY-drag[1])*.005));drag=[e.clientX,e.clientY]}};cv.onpointerup=cv.onpointercancel=()=>drag=null;
+return{set,tick(dt,tm){const w=fit(r,cam,cv);if(!w)return;const h=cv.clientHeight;cam.position.z=w<560?18:13;cam.position.y=2.4;cam.lookAt(0,0,0);if(!drag&&!still)ry+=dt*.13;g.rotation.set(rx,ry,0);pul.forEach(p=>{const f=(tm*p.v+p.o)%1;p.p.position.lerpVectors(p.a,p.b,p.rv?1-f:f)});r.render(sc,cam);nodes.forEach(n=>{n.m.rotation.y+=dt*.3;n.m.getWorldPosition(V);const z=V.z;V.y-=n.s==1?.62:n.s+.08;V.project(cam);const x=Math.max(n.e.offsetWidth/2+4,Math.min(w-n.e.offsetWidth/2-4,(V.x+1)/2*w));n.e.style.transform=`translate(${x}px,${(1-V.y)/2*h}px) translateX(-50%)`;n.e.style.opacity=n.e.className?1:Math.max(w<560?0:.3,Math.min(1,(w<560?.45:.68)+z*.16))})}}};
+let cur=0;const team=i=>{cur=i;const o=N[i];$('nf').innerHTML=N.map((x,k)=>`<button type="button" aria-pressed="${k==i}" data-i="${k}">${x.n}</button>`).join('');$('side').innerHTML=`<h3>${o.n}</h3><dl><dt><i style="background:#fff"></i>${o.c}</dt><dd>${o.t}</dd><dt><i style="background:#6fa8f2"></i>Sub-agents</dt><dd>${o.a.join(', ')}</dd><dt><i style="background:#f0b93a"></i>${o.m}</dt><dd>${o.b}</dd><dt><i style="background:#ff5a75"></i>${o.g}</dt><dd>The check that sits above the agents.</dd></dl>`;web&&web.set(o)};
+$('nf').onclick=e=>{const i=e.target.dataset.i;if(i!==undefined){team(+i);$('nf').children[i].focus()}};team(0);
+/* ---------- pages ---------- */
+const ids=['home','projects','agents','career','training','contact'];let page='';
+const show=(first)=>{const h=location.hash.slice(1),id=ids.includes(h)?h:'home';if(id==page)return;page=id;ids.forEach(x=>{$(x).hidden=x!=id;$(x).classList.remove('turn')});if(!first||id=='career')$(id).classList.add('turn');document.querySelectorAll('.top a').forEach(a=>{if(a.hash=='#'+id){a.setAttribute('aria-current','page');const n=a.parentNode;n.scrollLeft=a.offsetLeft-n.offsetLeft-60}else a.removeAttribute('aria-current')});scrollTo(0,0);
+if(has3)try{if(id=='home'&&!mill)mill=buildMill();if(id=='agents'&&!web){web=buildWeb();web.set(N[cur])}}catch(e){if(id=='agents')$('stage').hidden=true;else $('again').hidden=true}};
+if(!has3){$('stage').hidden=true;$('again').hidden=true}
+addEventListener('hashchange',()=>show());show(true);requestAnimationFrame(()=>scrollTo(0,0));addEventListener('load',()=>scrollTo(0,0));
+let last=0;const loop=t=>{const dt=Math.min(.05,(t-last)/1000);last=t;if(!document.hidden){if(page=='home'&&mill&&scrollY<innerHeight)mill(dt,t/1000);if(page=='agents'&&web&&$('stage').getBoundingClientRect().bottom>0)web.tick(dt,t/1000)}requestAnimationFrame(loop)};requestAnimationFrame(loop);
 }
 </script>
 </body>

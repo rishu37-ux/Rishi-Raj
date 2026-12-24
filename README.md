@@ -1,7 +1,7 @@
 # Rishi Raj Profile
 
-Professional profile website of Rishi Raj, Sunder Nagar, Himachal Pradesh: career, training, institutional MoUs and software projects.
+Portfolio website of Rishi Raj, Sunder Nagar, Himachal Pradesh: projects, AI agent systems, career, training and contact.
 
-The whole site is one file, `index.html`. Open it in a browser, or publish it with GitHub Pages: **Settings → Pages → Deploy from a branch → `main` / root**.
-
-To edit, change the career list (`T`) and the project list (`P`) in the script at the bottom of `index.html`.
+- `index.html` holds the whole site. Projects are in the list `P`, agent teams in `N` and career entries in `T`, inside the script at the bottom.
+- `assets/` holds the project screenshots (sample data only) and Three.js r128 (MIT licence), used for the 3D scenes.
+- `Rishi_Raj_Profile.pdf` is the printable profile.
